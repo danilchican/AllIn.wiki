@@ -4,9 +4,11 @@ The list of errors codes and their description:
 
 | Description | Code |
 | ----------------- | ---- |
-| Can't logout from server! | 401  |
-| User not found! | 404  |
-| Something went wrong! | 500  |
+| Unauthorized | 401  |
+| Forbidden | 403  |
+| Not Found | 404  |
+| Internal Server Error | 500  |
+| Service Temporarily Unavailable | 503  |
 
 ## Error example response
 If server returns some error, you can handle it by getting error's value from response. Every error has response like below:
