@@ -49,7 +49,7 @@ To get info about authenticated user, you should send the GET request with `Auth
 
 
 ###Success response
-Returns json data with success message.
+Returns json data with user data and code response.
 
 ````
 {
