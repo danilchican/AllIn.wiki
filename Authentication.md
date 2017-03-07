@@ -36,6 +36,51 @@ OR
     "code": 500
 }
 ````
+
+## Get user info
+To get info about authenticated user, you should send the GET request with `Authorization` header, which value is a valid token.
+
+| Description | Value |
+| ----------- | ---- |
+| URL | `/api/user`  |
+| Method | GET  |
+| Data params | none  |
+| Headers | Authorization: `Bearer <token>` |
+
+
+###Success response
+Returns json data with success message.
+
+````
+{
+    "user": {
+          "name": "Vladislav",
+          "email": "danilchican@mail.ru"
+    },
+    "code": 200
+}
+````
+
+###Errors response
+
+Returns json data with code and error message.
+
+````
+{
+    "error": "User not found!",
+    "code": 404
+}
+````
+
+OR
+
+````
+{
+    "error": "Something went wrong!",
+    "code": 500
+}
+````
+
 ## Logout authenticated user 
 To logout user from system, you should send the POST request without any data params. If user is authenticated, then it will be logged out. 
 
@@ -44,7 +89,7 @@ To logout user from system, you should send the POST request without any data pa
 | URL | `/api/logout`  |
 | Method | POST  |
 | Data params | none  |
-| Headers | `Bearer <token>`  |
+| Headers | Authorization: `Bearer <token>` |
 
 ###Success response
 Returns json data with success message.
