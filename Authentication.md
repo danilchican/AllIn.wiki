@@ -55,3 +55,22 @@ Returns json data with success message.
     "code": 200
 }
 ````
+
+###Errors response
+
+Returns json data with code and error message.
+
+````
+{
+    "error": "Can't logout from server!",
+    "code": 401
+}
+````
+
+OR
+
+````
+{
+    "error": "Something went wrong!",
+    "code": 500
+}
