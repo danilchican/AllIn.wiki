@@ -1,6 +1,3 @@
-
-##Authentication
-
 If you want to authenticate user, you should send the POST request to our server with data params.
 When user is authenticated you've got the token, which should be used in every following request.
 
