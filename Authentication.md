@@ -6,8 +6,8 @@ If you want to authenticate user, you should send the POST request to our server
 | Description | Value |
 | ----------------- | ---- |
 | URL | `/api/authenticate`  |
-| Method | `POST`  |
-| Data params | `email, password`  |
+| Method | POST  |
+| Data params | `email`, `password`  |
 
 ###Success response
 Returns json data with variable, which names `token`.
@@ -26,7 +26,7 @@ To logout user from system, you should send the POST request without any data pa
 | Description | Value |
 | ----------------- | ---- |
 | URL | `/api/logout`  |
-| Method | `POST`  |
+| Method | POST  |
 | Data params | none  |
 | Headers | `Bearer <token>`  |
 
