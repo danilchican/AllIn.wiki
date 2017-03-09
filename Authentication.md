@@ -1,6 +1,6 @@
 1. [Log in user](https://github.com/danilchican/AllIn/wiki/Authentication#login-user)
-2. [Logout authenticated user](https://github.com/danilchican/AllIn/wiki/Authentication#logout-authenticated-user)
 2. [Get user info](https://github.com/danilchican/AllIn/wiki/Authentication#get-user-info)
+3. [Logout authenticated user](https://github.com/danilchican/AllIn/wiki/Authentication#logout-authenticated-user)
 
 ##Login user
 
