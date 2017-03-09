@@ -42,7 +42,7 @@ OR returns message if the user does not have any social accounts:
 }
 ````
 
-###Errors response
+###Error responses
 
 Returns json data with code and error message.
 
