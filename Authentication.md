@@ -16,7 +16,7 @@ When user is authenticated you've got the token, which should be used in every f
 ###Success response
 Returns json data.
 
-````
+````json
 {
     "token": "hash_value",
     "code": 200
@@ -27,7 +27,7 @@ Returns json data.
 
 Returns json data with code and error message.
 
-````
+````json
 {
     "error": "User credentials are not correct!",
     "code": 401
@@ -36,7 +36,7 @@ Returns json data with code and error message.
 
 OR
 
-````
+````json
 {
     "error": "Something went wrong!",
     "code": 500
@@ -57,7 +57,7 @@ To get info about authenticated user, you should send the GET request with `Auth
 ###Success response
 Returns json data with user data and code response.
 
-````
+````json
 {
     "user": {
           "name": "Vladislav",
@@ -71,7 +71,7 @@ Returns json data with user data and code response.
 
 Returns json data with code and error message.
 
-````
+````json
 {
     "error": "User not found!",
     "code": 404
@@ -80,7 +80,7 @@ Returns json data with code and error message.
 
 OR
 
-````
+````json
 {
     "error": "Something went wrong!",
     "code": 500
@@ -100,7 +100,7 @@ To logout user from system, you should send the POST request without any data pa
 ###Success response
 Returns json data with success message.
 
-````
+````json
 {
     "success": "User is logged off.",
     "code": 200
@@ -111,7 +111,7 @@ Returns json data with success message.
 
 Returns json data with code and error message.
 
-````
+````json
 {
     "error": "Can't logout from server!",
     "code": 401
@@ -120,7 +120,7 @@ Returns json data with code and error message.
 
 OR
 
-````
+````json
 {
     "error": "Something went wrong!",
     "code": 500
