@@ -15,7 +15,7 @@ You'll get the list of social networks if the user is authenticated or message e
 ###Success responses
 Returns `socials` by json if the user has any social accounts.
 
-````
+````json
 {
   "socials": [
     {
@@ -31,21 +31,20 @@ Returns `socials` by json if the user has any social accounts.
   ],
   "code": 200
 }
-````
+````json
 OR returns message if the user does not have any social accounts:
-````
+````json
 {
   "message": "User haven't any socials accounts!",
   "code": 200
 }
 ````
 
-
 ###Errors response
 
 Returns json data with code and error message.
 
-````
+````json
 {
     "error": "User not found!",
     "code": 404
@@ -54,7 +53,7 @@ Returns json data with code and error message.
 
 OR
 
-````
+````json
 {
     "error": "Something went wrong!",
     "code": 500
