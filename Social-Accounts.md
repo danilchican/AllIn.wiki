@@ -31,8 +31,10 @@ Returns `socials` by json if the user has any social accounts.
   ],
   "code": 200
 }
-````json
+````
+
 OR returns message if the user does not have any social accounts:
+
 ````json
 {
   "message": "User haven't any socials accounts!",
