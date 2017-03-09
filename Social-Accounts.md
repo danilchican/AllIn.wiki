@@ -10,7 +10,7 @@ You'll get the list of social networks if the user is authenticated or message e
 | URL | `/api/socials`  |
 | Method | GET |
 | Data params | none | 
-
+| Headers | Authorization: `Bearer <token>` |
 
 ###Success responses
 Returns `socials` by json if the user has any social accounts.
