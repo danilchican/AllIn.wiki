@@ -1,1 +1,37 @@
-Some desc.
+You should send the GET request to server to get social accounts, which attached to user.
+You'll get the list of social networks if the user is authenticated or message error.
+
+| Description | Value |
+| ----------------- | ---- |
+| URL | `/api/socials`  |
+| Method | GET |
+| Data params | none | 
+
+
+###Success responses
+Returns `socials` by json if the user has any social accounts.
+
+````
+{
+  "socials": [
+    {
+      "id": 1,
+      "provider_user_id": "01234567",
+      "provider": "vkontakte"
+    },
+    {
+      "id": 2,
+      "provider_user_id": "0123456789012345",
+      "provider": "facebook"
+    }
+  ],
+  "code": 200
+}
+````
+OR returns message if the user does not have any social accounts:
+````
+{
+  "message": "User haven't any socials accounts!",
+  "code": 200
+}
+````
