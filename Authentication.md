@@ -23,7 +23,7 @@ Returns json data.
 }
 ````
 
-###Errors response
+###Error responses
 
 Returns json data with code and error message.
 
@@ -67,7 +67,7 @@ Returns json data with user data and code response.
 }
 ````
 
-###Errors response
+###Error responses
 
 Returns json data with code and error message.
 
@@ -107,7 +107,7 @@ Returns json data with success message.
 }
 ````
 
-###Errors response
+###Error responses
 
 Returns json data with code and error message.
 
