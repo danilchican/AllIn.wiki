@@ -1,3 +1,5 @@
+1. [Get user's social accounts](https://github.com/danilchican/AllIn/wiki/Social-Accounts#get-users-social-accounts)
+
 ## Get user's social accounts
 
 You should send the GET request to server to get social accounts, which attached to user.
