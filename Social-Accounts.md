@@ -35,3 +35,24 @@ OR returns message if the user does not have any social accounts:
   "code": 200
 }
 ````
+
+
+###Errors response
+
+Returns json data with code and error message.
+
+````
+{
+    "error": "User not found!",
+    "code": 404
+}
+````
+
+OR
+
+````
+{
+    "error": "Something went wrong!",
+    "code": 500
+}
+````
