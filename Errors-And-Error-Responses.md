@@ -13,7 +13,7 @@ The list of errors codes and their description:
 ## Error example response
 If server returns some error, you can handle it by getting error's value from response. Every error has response like below:
 
-````
+````json
 {
     "error": "Hey, what do you think you are doing!?"
 }
