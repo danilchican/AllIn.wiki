@@ -1,3 +1,9 @@
+1. [Log in user](https://github.com/danilchican/AllIn/wiki/Authentication#login-user)
+2. [Logout authenticated user](https://github.com/danilchican/AllIn/wiki/Authentication#logout-authenticated-user)
+2. [Get user info](https://github.com/danilchican/AllIn/wiki/Authentication#get-user-info)
+
+##Login user
+
 If you want to authenticate user, you should send the POST request to our server with data params.
 When user is authenticated you've got the token, which should be used in every following request.
 
