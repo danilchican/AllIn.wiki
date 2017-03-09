@@ -1,3 +1,5 @@
+## Get user's social accounts
+
 You should send the GET request to server to get social accounts, which attached to user.
 You'll get the list of social networks if the user is authenticated or message error.
 
