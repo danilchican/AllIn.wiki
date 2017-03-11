@@ -1,6 +1,6 @@
 1. [Get user's social accounts](https://github.com/danilchican/AllIn/wiki/Social-Accounts#get-users-social-accounts)
 
-## List of connected socials
+### List of connected socials:
  1. [VK](http://vk.com/)
  2. [Facebook](http://facebook.com/)
 
