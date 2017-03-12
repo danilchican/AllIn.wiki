@@ -61,7 +61,8 @@ Returns json data with user data and code response.
 {
     "user": {
           "name": "Vladislav",
-          "email": "danilchican@mail.ru"
+          "email": "danilchican@mail.ru",
+          "avatar": "https://pp.userapi.com/c639423/v639423739/a0e0/zxc70crk1Y8.jpg",
     },
     "code": 200
 }
