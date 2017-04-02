@@ -1,7 +1,7 @@
 1. [Get user's social accounts](https://github.com/danilchican/AllIn/wiki/Social-Accounts#get-users-social-accounts)
 
 ### List of connected socials:
- 1. [VK](http://vk.com/)
+ 1. [Twitter](http://twitter.com)
  2. [Facebook](http://facebook.com/)
 
 ## Get user's social accounts
@@ -25,7 +25,7 @@ Returns `socials` by json if the user has any social accounts.
     {
       "id": 1,
       "provider_user_id": "01234567",
-      "provider": "vkontakte"
+      "provider": "twitter"
     },
     {
       "id": 2,
