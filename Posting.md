@@ -50,3 +50,22 @@ Returns json data with code and error message.
   "status_code": 500
 }
 ````
+
+OR
+
+````json
+{
+  "status": false,
+  "code": 400,
+  "errors": [
+    {
+      "message": "Status is a duplicate." // or other error message
+    }
+  ],
+  "posts": {
+    "twitter": {
+      "status": false
+    }
+  }
+}
+````
