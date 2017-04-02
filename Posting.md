@@ -1,6 +1,6 @@
 ## Publish new post to social networks
 
-You should send the POST request to server to publish new post in social networks.
+You should send the POST request to server to publish new post in social networks. 
 You'll get the success response or message error.
 
 | Description | Value |
