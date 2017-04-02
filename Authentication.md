@@ -2,7 +2,7 @@
 2. [Get user info](https://github.com/danilchican/AllIn/wiki/Authentication#get-user-info)
 3. [Logout authenticated user](https://github.com/danilchican/AllIn/wiki/Authentication#logout-authenticated-user)
 
-##Login user
+## Login user
 
 If you want to authenticate user, you should send the POST request to our server with data params.
 When user is authenticated you've got the token, which should be used in every following request.
@@ -13,7 +13,7 @@ When user is authenticated you've got the token, which should be used in every f
 | Method | POST  |
 | Data params | `email`, `password`  |
 
-###Success response
+### Success response
 Returns json data.
 
 ````json
@@ -23,7 +23,7 @@ Returns json data.
 }
 ````
 
-###Error responses
+### Error responses
 
 Returns json data with code and error message.
 
@@ -54,7 +54,7 @@ To get info about authenticated user, you should send the GET request with `Auth
 | Headers | Authorization: `Bearer <token>` |
 
 
-###Success response
+### Success response
 Returns json data with user data and code response.
 
 ````json
@@ -68,7 +68,7 @@ Returns json data with user data and code response.
 }
 ````
 
-###Error responses
+### Error responses
 
 Returns json data with code and error message.
 
@@ -98,7 +98,7 @@ To logout user from system, you should send the POST request without any data pa
 | Data params | none  |
 | Headers | Authorization: `Bearer <token>` |
 
-###Success response
+### Success response
 Returns json data with success message.
 
 ````json
@@ -108,17 +108,7 @@ Returns json data with success message.
 }
 ````
 
-OR if post is planned
-
-````json
-{
-  "status": true,
-  "code": 200,
-  "message": "Tweet will be posted at 1999-01-01 00:00"
-}
-````
-
-###Error responses
+### Error responses
 
 Returns json data with code and error message.
 
