@@ -30,6 +30,16 @@ Returns json data.
 }
 ````
 
+OR if post is planned
+
+````json
+{
+  "status": true,
+  "code": 200,
+  "message": "Tweet will be posted at 1999-01-01 00:00"
+}
+````
+
 ### Error responses
 
 Returns json data with code and error message.
