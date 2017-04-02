@@ -1,5 +1,3 @@
-How to post.
-
 ## Publish new post to social networks
 
 You should send the POST request to server to publish new post in social networks.
@@ -11,3 +9,34 @@ You'll get the success response or message error.
 | Method | POST |
 | Data params | `is_plan`(bool), `body`(text), `socials`(array:id,provider), `date`:"Y-m-d H:i"  | 
 | Headers | Authorization: `Bearer <token>` |
+
+
+### Success response
+Returns json data.
+
+````json
+{
+  "status": true,
+  "code": 200,
+  "message": "Your post was published!",
+  "posts": {
+    "facebook": {
+      "status": true
+    },
+    "twitter": {
+      "status": true
+    }
+  }
+}
+````
+
+### Error responses
+
+Returns json data with code and error message.
+
+````json
+{
+  "message": "The given data failed to pass validation.",
+  "status_code": 500
+}
+````
