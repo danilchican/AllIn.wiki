@@ -2,4 +2,5 @@
 2. [Installation](https://github.com/danilchican/AllIn/wiki/Installation)
 3. [Authentication](https://github.com/danilchican/AllIn/wiki/Authentication)
 4. [Social Accounts](https://github.com/danilchican/AllIn/wiki/Social-Accounts)
-5. [Errors And Error Responses](https://github.com/danilchican/AllIn/wiki/Errors-And-Error-Responses)
+5. [Posting](https://github.com/danilchican/AllIn/wiki/Posting)
+6. [Errors And Error Responses](https://github.com/danilchican/AllIn/wiki/Errors-And-Error-Responses)
