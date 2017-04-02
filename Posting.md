@@ -59,7 +59,7 @@ OR
   "code": 400,
   "errors": [
     {
-      "message": "Status is a duplicate." 
+      "message": "Status is a duplicate or some error message." 
     }
   ],
   "posts": {
