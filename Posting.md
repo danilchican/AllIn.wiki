@@ -9,5 +9,5 @@ You'll get the success response or message error.
 | ----------------- | ---- |
 | URL | `/api/post/store`  |
 | Method | POST |
-| Data params | `is_plan`(bool), `body`(text), `socials`(array[id,provider]), `date`:"Y-m-d H:i"  | 
+| Data params | `is_plan`(bool), `body`(text), `socials`(array:id,provider), `date`:"Y-m-d H:i"  | 
 | Headers | Authorization: `Bearer <token>` |
