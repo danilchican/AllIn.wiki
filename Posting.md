@@ -113,7 +113,6 @@ Server will return post data if the post has been founded.
            "status": 1,
            "provider": "twitter"
         },
-        ...
      ]
   }
 }
