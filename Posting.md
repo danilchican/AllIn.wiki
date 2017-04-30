@@ -12,7 +12,7 @@ You'll get the success response or message error.
 | ----------------- | ---- |
 | URL | `/api/post/store`  |
 | Method | POST |
-| Data params | `is_plan`(1/0), `body`(text), `socials`(array:id,provider), `date`:"Y-m-d H:i"  | 
+| Data params | `is_plan`(1/0), `body`(text), `socials`(array:id,provider), `date`:"YYYY-mm-dd HH:ii"  | 
 | Headers | Authorization: `Bearer <token>` |
 
 
@@ -134,7 +134,7 @@ You should send the GET request to server to get posts by date.
 | ----------------- | ---- |
 | URL | `/api/posts/find/{date}`  |
 | Method | GET |
-| Data params | `date`:"Y-m-d" | 
+| Data params | `date`:"YYYY-mm-dd" | 
 | Headers | Authorization: `Bearer <token>` |
 
 
