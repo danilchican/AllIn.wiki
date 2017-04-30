@@ -1,3 +1,7 @@
+1. [Publish new post to social networks](https://github.com/danilchican/AllIn/wiki/Posting#publish-new-post-to-social-networks)
+2. [Get last post of user](https://github.com/danilchican/AllIn/wiki/Posting#get-last-planned-or-not-post)
+
+
 ## Publish new post to social networks
 
 You should send the POST request to server to publish new post in social networks. 
@@ -67,5 +71,58 @@ OR
       "status": false
     }
   }
+}
+````
+
+## Get last planned (or not) post
+
+You should send the GET request to server to get last post from storage. 
+
+| Description | Value |
+| ----------------- | ---- |
+| URL | `/api/post/last/{planned?}`  |
+| Method | GET|
+| Data params | `none` | 
+| Headers | Authorization: `Bearer <token>` |
+| Comment | The `planned` attribute is not require. Use it only when you want to get the last planned post else you will get the simple latest post. |
+
+### Success response
+Returns json data.
+Server will return post data if the post has been founded.
+
+````json
+{
+  "post": {
+     "id": 154,
+     "body": "Body of the post!",
+     "planned": 1,
+     "socials": [
+        {
+           "id": 12,
+           "social_post_id": "1480076042064152_1534056993332723",
+           "post_id": 18,
+           "provider_id": 2,
+           "status": 1,
+           "provider": "facebook"
+        },
+        {
+           "id": 13,
+           "social_post_id": "858667260872974336",
+           "post_id": 18,
+           "provider_id": 3,
+           "status": 1,
+           "provider": "twitter"
+        },
+        ...
+     ]
+  }
+}
+````
+
+ELSE if hasn't been founded:
+
+````json
+{
+  "post": null
 }
 ````
