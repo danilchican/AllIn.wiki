@@ -29,7 +29,7 @@ Returns json data.
 }
 ````
 
-OR hasn't any posts then you will get the response `[]` that means empty array 
+OR if you haven't any posts you'll get the response `[]` that means empty array 
 
 ````json
 []
