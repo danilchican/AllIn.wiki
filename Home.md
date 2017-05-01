@@ -8,4 +8,5 @@ The Allin project was build on Laravel 5.4. We're made own API for other develop
 3. [Social Accounts](https://github.com/danilchican/AllIn/wiki/Social-Accounts)
  1. [Get user's social accounts](https://github.com/danilchican/AllIn/wiki/Social-Accounts#get-users-social-accounts)
 5. [How to post?](https://github.com/danilchican/AllIn/wiki/Posting)
-6. [Errors And Error Responses](https://github.com/danilchican/AllIn/wiki/Errors-And-Error-Responses)
+6. [Statistics](https://github.com/danilchican/AllIn/wiki/Statistics)
+7. [Errors And Error Responses](https://github.com/danilchican/AllIn/wiki/Errors-And-Error-Responses)
